@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/displaysurvey.css" rel="stylesheet" />
+    <link href="../css/survey.css" rel="stylesheet" />
+    <link href="../css/index.css" rel="stylesheet" />
+    <link href="../footer/footer.css" rel="stylesheet" />
+    <link href="../header/header.css" rel="stylesheet" />
+    <link href="../css/font.css" rel="stylesheet" />
+    <script src="../javascript/form.js" ></script>
+    <title>Survey</title>
+</head>
+
+<body>
+    <header class="header">
+    <nav class="navbar">
+      <!-- logo and company name -->
+      <div class="brand">
+        <a href="../html/index.html">
+          <img src="../photo/logo.png" alt="ARSUS LOGO">
+        </a>
+        <h1>ARSUS COMPUTER SELL</h1>
+      </div>
+      <!-- navigation link -->
+      <div class="nav-menu">
+        <a href="index.html" class="navLinks">Home</a>
+        <!-- product dropdown -->
+        <div class="dropdown">
+          <a href="#" class="navLinks">Products ▾</a>
+          <div class="dropdown-content">
+            <a href="../html/product1.html">Product 1</a>
+            <a href="../html/product2.html">Product 2</a>
+            <a href="../html/product3.html">Product 3</a>
+            <a href="../html/product4.html">Product 4</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="../html/about_us.html" class="navLinks">About ▾</a>
+          <div class="dropdown-content">
+            <a href="../html/about_us.html">About Us</a>
+            <a href="../html/branch.html">Branch</a>
+          </div>
+        </div>
+        <a href="../html/Live_chat.html" class="navLinks">Contact</a>
+        <!-- more dropdown -->
+        <div class="dropdown">
+          <a href="#" class="navLinks">More ▾</a>
+
+          <div class="dropdown-content">
+            <a href="../html/payment.html">Payment</a>
+            <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
+            <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
+            <a href="../html/FAQ(General).html">FAQ (General)</a>
+            <a href="../html/event.html">Event</a>
+            <a href="../html/survey.html">Survey</a>
+            <a href="../html/Membership.html">Membership</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+    <br><br><br>
+    <h1>Survey</h1>
+    <div id="survey">
+        <form action="../html/survey.html" method="get" id="Survey">
+            <fieldset>
+                <legend>Customer Info</legend>
+                <div>
+                    <label for="custName">Your Name* </label>
+                    <input name="name" id="custName" type="text" placeholder="First and Last Name" required />
+                </div>
+                <div>
+                    Age*
+                    <input name="age" id="custAge" type="radio" value="12-17" required/>
+                    <label for="custAge" > 12 - 17 </label>
+                    <input name="age" id="custAge" type="radio" value="18-25" checked />
+                    <label for="custAge"> 18 - 25 </label>
+                    <input name="age" id="custAge" type="radio" value="26-35" />
+                    <label for="custAge"> 26 - 35 </label>
+                    <input name="age" id="custAge" type="radio" value="35+" />
+                    <label for="custAge"> 35 Above</label>
+                </div>
+                <div>
+                    <label for="custPhone">Phone* </label>
+                    <input name="phonenumber" id="custPhone" type="tel" placeholder="(nnn)nnn-nnnn" required
+                    pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" />
+                </div>
+            </fieldset>
+            <fieldset id="survey">
+                <legend>Required Field</legend>
+                <p>Rate (1 - Awful, 2 - Bad, 3 - Average, 4 - Good, 5 - Excellent)</p>
+                <div>
+                    Website Design* &nbsp;&nbsp;&nbsp;&nbsp;
+                    <input name="website" id="webDesign" type="radio" value="1" required/>
+                    <label for="webDesign"> 1 </label>
+                    <input name="website" id="webDesign" type="radio" value="2"/>
+                    <label for="webDesign"> 2 </label>
+                    <input name="website" id="webDesign" type="radio" value="3" checked/>
+                    <label for="webDesign"> 3 </label>
+                    <input name="website" id="webDesign" type="radio" value="4"/>
+                    <label for="webDesign"> 4 </label>
+                    <input name="website" id="webDesign" type="radio" value="5"/>
+                    <label for="webDesign"> 5 </label>
+                </div>
+                <div>
+                    Customer Service* &nbsp;
+                    <input name="service" id="custService" type="radio" value="1" required/>
+                    <label for="custService">1</label>
+                    <input name="service" id="custService" type="radio" value="2" />
+                    <label for="custService">2</label>
+                    <input name="service" id="custService" type="radio" value="3" checked/>
+                    <label for="custService">3</label>
+                    <input name="service" id="custService" type="radio" value="4" />
+                    <label for="custService">4</label>
+                    <input name="service" id="custService" type="radio" value="5" />
+                    <label for="custService">5</label> 
+                </div>
+                <div>
+                    Rate Us* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input name="rate" id="custRate" type="radio" value="1" required/>
+                    <label for="custRate">1</label>
+                    <input name="rate" id="custRate" type="radio" value="2" />
+                    <label for="custRate">2</label>
+                    <input name="rate" id="custRate" type="radio" value="3" checked/>
+                    <label for="custRate">3</label>
+                    <input name="rate" id="custRate" type="radio" value="4" />
+                    <label for="custRate">4</label>
+                    <input name="rate" id="custRate" type="radio" value="5" />
+                    <label for="custRate">5</label>
+                </div>
+                <div>
+                    Arsus Product* &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <input name="product" id="custReview" type="radio" value="1" required/>
+                    <label for="custReview">1</label>
+                    <input name="product" id="custReview" type="radio" value="2" />
+                    <label for="custReview">2</label>
+                    <input name="product" id="custReview" type="radio" value="3" checked/>
+                    <label for="custReview">3</label>
+                    <input name="product" id="custReview" type="radio" value="4" />
+                    <label for="custReview">4</label>
+                    <input name="product" id="custReview" type="radio" value="5" />
+                    <label for="custReview">5</label>
+                </div>
+            </fieldset>
+            <fieldset id="survey2" >
+                <legend>Not Required</legend>
+                <span>Feel Free to do</span>
+                <div>
+                   Would you buy Arsus product again?
+                   <input name="product" id="custProduct" type="radio" value="yes"/>
+                   <label for="custProduct">Yes</label>
+                   <input name="product" id="custProduct" type="radio" value="no"/>
+                   <label for="custProduct">No</label></br>
+                   <label>If no why: </label>
+                   <input name="product" id="custProduct" type="text" />
+                </div>
+                <div>
+                    How do you know Arsus?(can select multiple answer)
+                    </br><input name="Arsus" id="heardArsus" type="checkbox" />
+                    <label for="heardArsus">Facebook</label>
+                    </br><input name="Arsus" id="heardArsus" type="checkbox" />
+                    <label for="heardArsus">Instagram</label>
+                    </br><input name="Arsus" id="heardArsus" type="checkbox" />
+                    <label for="heardArsus">Google</label>
+                    </br><label for="heardArsus">Others: </label>
+                    <input name="Arsus" id="heardArsus" type="text" placeholder="specify " />  
+                </div>
+            </fieldset>
+            <fieldset id="feedback">
+                <legend>Feedback</legend>
+                <label>How to improve our website?</label>
+                <textarea name="survey" id="custSurvey" placeholder="Write Your Opinion Here" ></textarea>
+            </fieldset>
+            <p id="submit">
+            <input type="submit" value="Submit"/>
+            <input type="reset" value="Clear" onchange="cancel();"/>
+            </p>
+        </form>
+    </div>
+    <script>
+        linebreak();
+    </script>
+    <footer>
+    <div class="footer-container">
+      <!-- COMPANY SLOGAN -->
+      <div class="footer-box">
+        <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
+      </div>
+
+      <!-- our team -->
+      <div class="footer-box">
+        <h2>OUR TEAM</h2>
+        <ul>
+          <li>Lim Jin Soon</li>
+          <li>Chong Jing Wei</li>
+          <li>Chong Kar Hoe</li>
+          <li>Beng Chen Wei</li>
+          <li>Chan Chee Ming</li>
+        </ul>
+      </div>
+
+      <!-- contact us -->
+      <div class="footer-box">
+        <h2>CONTACT US</h2>
+        <address>
+          <p>
+            &#128231;
+            <a href="mailto:csarsus@gmail.com">
+              csarsus@gmail.com
+            </a>
+          </p>
+          <p>
+            &#128241;
+            <a href="tel:+60123456789">
+              +60 123-456789
+            </a>
+          </p>
+        </address>
+
+        <!-- social -->
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">
+            <img src="../photo/facebook.png" alt="Facebook">
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="../photo/IG.jpg" alt="Instagram">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../photo/twitter.png" alt="Twitter">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+</body>
+</html>
