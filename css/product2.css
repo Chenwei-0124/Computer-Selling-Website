@@ -1,0 +1,391 @@
+
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        rgba(102,126,234,0.65),
+        rgba(118,75,162,0.65)
+    );
+
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* MAIN PRODUCT PAGE */
+
+.product-page {
+    width: 100%;
+    padding: 150px 5% 60px;
+}
+
+/* PRODUCT SLIDESHOW SECTION */
+
+.slideshow-section {
+    max-width: 1000px;
+    margin: 0 auto 50px;
+    padding: 35px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(31,38,135,0.15);
+}
+
+/* PRODUCT HEADING */
+
+.product-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.product-subtitle {
+    color: #ffe08a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.product-heading h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 12px;
+}
+
+.product-heading p:last-child {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.9);
+}
+
+/* SLIDESHOW */
+
+.slideshow-container {
+    max-width: 800px;
+    position: relative;
+    margin: auto;
+}
+
+.gt-slide {
+    display: none;
+    text-align: center;
+}
+
+.gt-slide img {
+    width: 100%;
+    max-width: 600px;
+    height: 380px;
+    object-fit: contain;
+}
+
+/* FADE EFFECT */
+
+.fade {
+    animation: fade 1.5s ease;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* PREVIOUS AND NEXT BUTTONS */
+
+.prev,
+.next {
+    cursor: pointer;
+
+    position: absolute;
+    top: 50%;
+
+    width: auto;
+    padding: 14px;
+
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    border-radius: 10px;
+    background: rgba(65,57,115,0.7);
+
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover,
+.next:hover {
+    background: #ffd166;
+    color: #493d72;
+}
+
+/* SLIDESHOW DOTS */
+
+.dots-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.dot {
+    cursor: pointer;
+
+    height: 14px;
+    width: 14px;
+    margin: 0 5px;
+
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 50%;
+
+    display: inline-block;
+    transition: background-color 0.5s ease;
+}
+
+.dot.active,
+.dot:hover {
+    background-color: #ffd166;
+}
+
+/* PRODUCT INFORMATION */
+
+.product-information {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(31,38,135,0.15);
+}
+
+/* SPECIFICATION HEADING */
+
+.specification-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.specification-heading h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+/* SPECIFICATION TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.information {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    background: rgba(255,255,255,0.08);
+}
+
+.information th,
+.information td {
+    padding: 18px;
+    border: 1px solid rgba(255,255,255,0.25);
+    text-align: left;
+    line-height: 1.8;
+}
+
+.information thead th {
+    background: rgba(65,57,115,0.8);
+    color: #ffd166;
+    font-size: 1.1rem;
+}
+
+.information tbody th {
+    width: 25%;
+    color: #ffe08a;
+    background: rgba(255,255,255,0.08);
+}
+
+.information tbody tr {
+    transition: background 0.3s ease;
+}
+
+.information tbody tr:hover {
+    background: rgba(255,255,255,0.12);
+}
+
+/* PRICE */
+
+.product-price {
+    color: #ffd166;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+/* BRANCH INFORMATION */
+
+.branch-information {
+    text-align: center;
+    margin-top: 35px;
+
+    color: white;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.branch-information a {
+    color: #ffe08a;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.branch-information a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* VIDEO SECTION */
+
+.video-section {
+    max-width: 1000px;
+    margin: 50px auto 0;
+    padding: 35px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(31,38,135,0.15);
+}
+
+.video-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.video-heading h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 12px;
+}
+
+.video-heading p:last-child {
+    color: rgba(255,255,255,0.9);
+}
+
+.video-container {
+    width: 100%;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    border-radius: 15px;
+}
+
+/* BOTTOM MESSAGE */
+
+.product-message {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 800px) {
+
+    .product-page {
+        padding: 180px 4% 50px;
+    }
+
+    .slideshow-section,
+    .product-information,
+    .video-section {
+        padding: 25px;
+    }
+
+    .gt-slide img {
+        height: 300px;
+    }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 550px) {
+
+    .product-page {
+        padding: 180px 15px 40px;
+    }
+
+    .slideshow-section,
+    .product-information,
+    .video-section {
+        padding: 18px;
+    }
+
+    .gt-slide img {
+        height: 220px;
+    }
+
+    .prev,
+    .next {
+        padding: 9px;
+        font-size: 16px;
+    }
+
+    .information th,
+    .information td {
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+
+    .information tbody th {
+        width: 32%;
+    }
+
+    .product-subtitle {
+        font-size: 0.75rem;
+    }
+
+    .video-heading h2 {
+        font-size: 1.7rem;
+    }
+
+}

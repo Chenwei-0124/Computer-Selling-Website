@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <link href="../css/payment.css" rel="stylesheet"/>
+    <link href="../css/display.css" rel="stylesheet"/>
+    <link href="../footer/footer.css" rel="stylesheet"/>
+    <link href="../header/header.css" rel="stylesheet" />
+    <link href="../css/index.css" rel="stylesheet" />
+    <link href="../css/font.css" rel="stylesheet"/>
+    <script type="text/javascript" src="../javascript/disable.js"></script>
+    <script type="text/javascript" src="../javascript/calculation.js"></script>
+    <title>Checkout</title>
+</head>
+<body>
+<header class="header">
+    <nav class="navbar">
+      <!-- logo and company name -->
+      <div class="brand">
+        <a href="../html/index.html">
+          <img src="../photo/logo.png" alt="ARSUS LOGO">
+        </a>
+        <h1>ARSUS COMPUTER SELL</h1>
+      </div>
+      <!-- navigation link -->
+      <div class="nav-menu">
+        <a href="index.html" class="navLinks">Home</a>
+        <!-- product dropdown -->
+        <div class="dropdown">
+          <a href="#" class="navLinks">Products ▾</a>
+          <div class="dropdown-content">
+            <a href="../html/product1.html">Product 1</a>
+            <a href="../html/product2.html">Product 2</a>
+            <a href="../html/product3.html">Product 3</a>
+            <a href="../html/product4.html">Product 4</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="../html/about_us.html" class="navLinks">About ▾</a>
+          <div class="dropdown-content">
+            <a href="../html/about_us.html">About Us</a>
+            <a href="../html/branch.html">Branch</a>
+          </div>
+        </div>
+        <a href="../html/Live_chat.html" class="navLinks">Contact</a>
+        <!-- more dropdown -->
+        <div class="dropdown">
+          <a href="#" class="navLinks">More ▾</a>
+
+          <div class="dropdown-content">
+            <a href="../html/payment.html">Payment</a>
+            <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
+            <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
+            <a href="../html/FAQ(General).html">FAQ (General)</a>
+            <a href="../html/event.html">Event</a>
+            <a href="../html/survey.html">Survey</a>
+            <a href="../html/Membership.html">Membership</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+<br><br><br><br>
+<h1>Checkout</h1>
+<form action="../html/payment.html" method="get" id="payment">
+    <table id="order1">
+        <tr>
+            <td>Online Order</td>
+            <td id="left">Order Date:
+                <input type="text" name="time" id="time" size="10" align="right" disabled >
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3"><hr></td>
+        </tr>
+        <tr>
+            <td>Customer Name:</td>
+            <td><input name="custName" id="custName" type="text" required ></td>
+        </tr>
+        <tr>
+            <td>Tel No:</td>
+            <td><input name="custPhone" id="custPhone" type="tel" required 
+                pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$" ></td>
+        </tr>
+        <tr>
+            <td>Email Address: </td>
+            <td><input name="custMail" id="custMail" type="email" required placeholder="To receive your e-receipt"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><hr></td>
+        </tr>
+        <table id="order">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Amount(RM)</th>
+            </tr>
+            <tr>
+                <td>
+                    1.
+                    <select id="Product1" name="Product1" onchange="orders(this,1);">
+                        <option>Select an item</option>
+                        <option value="9000.00">Arsus GT727</option>
+                        <option value="6000.00">Arsus RT529</option>
+                        <option value="8000.00">Arsus Max-666</option>
+                        <option></option>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Price1" id="Price1" readonly >
+                </td>
+                <td>
+                    <select name="Qty1" id="Qty1" onchange="cal(this,1);" v  disabled>
+                        <script type="text/javascript">
+                          quantity();
+                        </script>
+                      </select>
+                </td>
+                <td>
+                    <input type="text" name="Amt1" id="Amt1"  value="0.00" onchange="calculate();" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    2.
+                    <select id="Product2" name="Product2" onchange="orders(this,2);">
+                        <option>Select an item</option>
+                        <option value="9000.00">Arsus GT727</option>
+                        <option value="6000.00">Arsus RT529</option>
+                        <option value="8000.00">Arsus Max-666</option>
+                        <option></option>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Price2" id="Price2" readonly >
+                </td>
+                <td>
+                    <select name="Qty2" id="Qty2" onchange="cal(this,2);"  disabled>
+                      <script type="text/javascript">
+                        quantity();
+                      </script>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Amt2" id="Amt2"  value="0.00" onchange="calculate();" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    3.
+                    <select id="Product3" name="Product3" onchange="orders(this,3);">
+                        <option>Select an item</option>
+                        <option value="9000.00">Arsus GT727</option>
+                        <option value="6000.00">Arsus RT529</option>
+                        <option value="8000.00">Arsus Max-666</option>
+                        <option></option>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Price3" id="Price3" readonly >
+                </td>
+                <td>
+                    <select name="Qty3" id="Qty3" onchange="cal(this,3);"  disabled>
+                      <script type="text/javascript">
+                        quantity();
+                      </script>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Amt3" id="Amt3"  value="0.00" onchange="calculate();" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    4.
+                    <select id="Product4" name="Product4" onchange="orders(this,4);">
+                        <option>Select an item</option>
+                        <option value="9000.00">Arsus GT727</option>
+                        <option value="6000.00">Arsus RT529</option>
+                        <option value="8000.00">Arsus Max-666</option>
+                        <option></option>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Price4" id="Price4" readonly>
+                </td>
+                <td>
+                    <select name="Qty4" id="Qty4" onchange="cal(this,4);"  disabled>
+                      <script type="text/javascript">
+                        quantity();
+                      </script>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" name="Amt4" id="Amt4" value="0.00" onchange="calculate();" disabled>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Shipping Fee
+                </td>
+                <td colspan="2">
+                    <select id="shipping" name="shipping"  onchange="fee();" >
+                        <option>Select Destination</option>
+                        <option value="10.00">1-3 Days Delivery</option>
+                        <option value="15.00">3-5 Days Delivery</option>
+                        <option value="20.00">5-7 Days Delivery</option>
+                    </select>
+                </td>
+                <td>
+                    <input type="text" value="0.00" id="shippingfee" name="shippingfee" disabled >
+                </td>
+            </tr>
+            <tr>
+                <td>Coupon Code(10% OFFER!!!):</td>
+                <td colspan="2"><input type="text" id="code" name="code" size="20" onchange="coupon();"/></td>
+                <td><input type="text" value="0.00" id="Code" name="Code" disabled/></td>
+            </tr>
+            <tr>
+                <td colspan="3" align="right">Tax(6%)</td>
+                <td><input type="text" value="0.00" id="Tax" name="Tax" disabled/></td>
+            </tr>
+            <tr>
+                <td colspan="3" style="text-align:right;">Total Amount:</td>
+                <td>
+                    <input name="total" id="total" value="0.00" type="text" disabled>
+                </td>
+            </tr>
+        </table>
+       <hr align="left">
+        </table>
+    <fieldset>
+        <legend>Billing Address</legend>
+        <label for="custAddress">House Address: </label>
+        <textarea name="Address" id="custAddress" required></textarea><br>
+        <div class="row">
+            <label for="custCity">City: </label>
+        <input type="text" name="City" id="custCity" required/>
+        </div>
+        <div class="row">
+            <label for="custState">State: </label>
+        <input name="State" id="custState" type="text" required />
+        </div>
+        <div class="row">
+            <label for="custZip">Zip Code:</label>
+        <input name="Zip" id="custZip" type="text" required/><br>
+        </div>
+        <br>
+        <label for="custRequest" id="custRequest">Anything to tell to the deliverer?</label>
+        <textarea name="Request" id="custRequest" ></textarea>
+    </fieldset>
+    <hr align-items="left">
+    <div id="payment">
+        <div class="row2">
+            <div >
+                <input name="payment" id="creditCard" type="radio" value="creditCard" required />
+                <label for="creditCard" class="pay">Credit Card</label>
+            </div>
+            <div id="right">
+                <input name="payment" id="eBanking" type="radio" value="eBanking" />
+                <label class="pay">E-Banking</label>
+            </div>
+        </div>
+        <br>
+        <section id="card">
+            <div id="cardDetail">
+                <span class="clear">CARD DETAILS</span>
+            </div>
+            <div>
+                <input name="cardNumber" id="cardNumber" type="text" placeholder="Card Number *"required /> 
+            </div>
+            <div class="right">
+                <input name="Expiration" id="Expiration" type="text" placeholder="Expiration *"required />
+                <input name="CVV" id="CVV" type="text" placeholder="CVV *"required  pattern="^\d{3}$"/> 
+            </div>
+            <p class="form">* Required: Save this payment method for future purchases?<br>Do not type in your real info!!!</p>
+            <input name="save" id="save" type="radio" required  />
+            <label for="save">Yes</label>
+            <input name="save" id="save2" type="radio"  />
+            <label for="save2">No</label>
+        </section>
+        <section id="ebanking">
+            <div id="bankDetail">
+                <label for="bank">CHOOSE A BANK:</label>
+                <select name="bank" id="bank">
+                    <option value="">Public Bank</option>
+                    <option value="">MayBank2u</option>
+                    <option value="">RHB Bank</option>
+                    <option value="">Hong Leong Bank</option>
+                    <option value="">CIMB Bank</option>
+                    <option value="">Bank Islam Malaysia</option>
+                </select>
+            </div>
+            <div>
+                <input name="userID" id="userID" type="text" required placeholder="User ID *" />
+            </div>
+            <div>
+                <input name="password" id="password" type="text" required placeholder="Password *" />
+            </div>
+            <div>
+                <input name="otp" id="otp" type="text" required placeholder="Type in your 6 OTP number *"
+                pattern="^\d{6}$" />
+            </div>
+            <p style="clear: both;">* Required: Do not type your real info!!!</p>
+        </section>
+    </div>
+   <p>
+    <input type="submit" value="Submit Order">
+    <input type="reset" value="Cancel Order" onclick="cancel();">
+   </p>
+</form>
+<footer>
+    <div class="footer-container">
+      <!-- COMPANY SLOGAN -->
+      <div class="footer-box">
+        <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
+      </div>
+
+      <!-- our team -->
+      <div class="footer-box">
+        <h2>OUR TEAM</h2>
+        <ul>
+          <li>Lim Jin Soon</li>
+          <li>Chong Jing Wei</li>
+          <li>Chong Kar Hoe</li>
+          <li>Beng Chen Wei</li>
+          <li>Chan Chee Ming</li>
+        </ul>
+      </div>
+
+      <!-- contact us -->
+      <div class="footer-box">
+        <h2>CONTACT US</h2>
+        <address>
+          <p>
+            &#128231;
+            <a href="mailto:csarsus@gmail.com">
+              csarsus@gmail.com
+            </a>
+          </p>
+          <p>
+            &#128241;
+            <a href="tel:+60123456789">
+              +60 123-456789
+            </a>
+          </p>
+        </address>
+
+        <!-- social -->
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">
+            <img src="../photo/facebook.png" alt="Facebook">
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="../photo/IG.jpg" alt="Instagram">
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../photo/twitter.png" alt="Twitter">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+    
+</body>
+</html>

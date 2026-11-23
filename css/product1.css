@@ -1,0 +1,254 @@
+@charset "utf-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgba(102,126,234,0.65),
+        rgba(118,75,162,0.65)
+    );
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.product-page{
+    width: 100%;
+    padding: 150px 5% 60px;
+}
+
+.slideshow-section{
+    max-width: 800px;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(31, 38, 125, 0.15);
+}
+
+.slideshow-container{
+    width: 100%;
+    position: relative;
+    margin: auto;
+}
+
+.mySlides{
+    display: none;
+    text-align: center;
+}
+
+.mySlides img{
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: contain;
+}
+
+.fade {
+    animation: fade 1.5s ease;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.dots-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.dot {
+    height: 14px;
+    width: 14px;
+    margin: 0 5px;
+
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 50%;
+
+    display: inline-block;
+    transition: background-color 0.5s ease;
+}
+
+.dot.active {
+    background-color: #ffd166;
+}
+
+.product-information{
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(31, 38, 125, 0.15);
+}
+
+.product-heading{
+    text-align: center;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.product-subtitle{
+    color: #ffe08a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.product-heading h1{
+    font-size: clamp(2rem,4vw,3rem);
+    margin-bottom: 15px;
+}
+
+.product-heading h2{
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    color: #ffe08a;
+}
+
+.table-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+.information{
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.information thead th {
+    background: rgba(65,57,115,0.8);
+    color: #ffd166;
+    font-size: 1.1rem;
+}
+
+.information th, .information td{
+    padding: 18px;
+    border: 1px solid rgba(255,255,255,0.25);
+    text-align: left;
+    line-height: 1.8;
+}
+
+.information tbody th{
+    width: 25%;
+    color: #ffe08a;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.information tbody tr{
+    transition: background 0.3s ease;
+}
+
+.information tbody tr:hover{
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.information .product-price {
+    color: #ffd166;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.branch-information a {
+    color: #ffe08a;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.branch-information a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* bottom msg */
+
+.product-message {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 800px) {
+
+    .product-page {
+        padding: 180px 4% 50px;
+    }
+
+    .product-information {
+        padding: 25px;
+    }
+
+    .slideshow-section {
+        padding: 20px;
+    }
+
+    .mySlides img {
+        height: 280px;
+    }
+
+}
+
+/* mobile */
+
+@media screen and (max-width: 550px) {
+
+    .product-page {
+        padding: 180px 15px 40px;
+    }
+
+    .product-information {
+        padding: 18px;
+    }
+
+    .mySlides img {
+        height: 220px;
+    }
+
+    .information th,
+    .information td {
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+
+    .information tbody th {
+        width: 32%;
+    }
+
+    .product-heading h1 {
+        font-size: 2rem;
+    }
+
+    .product-subtitle {
+        font-size: 0.75rem;
+    }
+
+    .branch-information {
+        font-size: 0.9rem;
+    }
+
+}
