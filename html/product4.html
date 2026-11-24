@@ -68,11 +68,12 @@
 
         <!-- SLIDESHOW -->
         <section class="slideshow-section">
-            <p class="section-subtitle">ARSUS GAMING SERIES</p>
-            <h1>ARSUS Max-666</h1>
-            <p class="section-description">
-                Experience High-End Gaming Performance
-            </p>
+
+            <div class="product-heading">
+                <p class="product-subtitle">ARSUS GAMING SERIES</p>
+                <h1>ARSUS Max-666</h1>
+                <p>Experience High-End Gaming Performance</p>
+            </div>
 
             <div class="slideshow-container">
 
@@ -98,6 +99,7 @@
 
                 <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
             </div>
 
             <div class="dots-container">
@@ -106,175 +108,200 @@
                 <span class="dot" onclick="currentSlide(3)"></span>
                 <span class="dot" onclick="currentSlide(4)"></span>
             </div>
+
         </section>
 
         <!-- PRODUCT SPECIFICATIONS -->
         <section class="product-information">
-            <h2>Technical Specifications</h2>
+
+            <div class="specification-heading">
+                <p class="product-subtitle">TECHNICAL INFORMATION</p>
+                <h2>Product Specifications</h2>
+            </div>
 
             <div class="table-container">
                 <table class="information">
 
-                    <tr>
-                        <th>Processor</th>
-                        <td>12th Gen Intel® Core™ i9-12900H Processor 2.5 GHz (24M Cache, up to 5.0 GHz, 14 cores: 6 P-cores and 8 E-cores)</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th>Specification</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <th>Operating System</th>
-                        <td>Windows 11 Pro</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <th>Processor</th>
+                            <td>12th Gen Intel® Core™ i9-12900H Processor 2.5 GHz (24M Cache, up to 5.0 GHz, 14 cores: 6 P-cores and 8 E-cores)</td>
+                        </tr>
 
-                    <tr>
-                        <th>Video Card</th>
-                        <td>
-                            NVIDIA® GeForce RTX™ 3080 Ti Laptop GPU<br>
-                            ROG Boost: 1445MHz* at 150W (1395MHz Boost Clock+50MHz OC, 125W+25W Dynamic Boost)<br>
-                            16GB GDDR6
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Operating System</th>
+                            <td>Windows 11 Pro</td>
+                        </tr>
 
-                    <tr>
-                        <th>Memory</th>
-                        <td>
-                            32GB DDR5-4800 SO-DIMM x 2<br>
-                            Max Capacity: 64GB<br>
-                            Support dual channel memory
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Video Card</th>
+                            <td>
+                                NVIDIA® GeForce RTX™ 3080 Ti Laptop GPU<br>
+                                ROG Boost: 1445MHz* at 150W (1395MHz Boost Clock+50MHz OC, 125W+25W Dynamic Boost)<br>
+                                16GB GDDR6
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Hard Drive</th>
-                        <td>2TB PCIe® 4.0 NVMe™ M.2 Performance SSD</td>
-                    </tr>
+                        <tr>
+                            <th>Memory</th>
+                            <td>
+                                32GB DDR5-4800 SO-DIMM x 2<br>
+                                Max Capacity: 64GB<br>
+                                Support dual channel memory
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Display</th>
-                        <td>
-                            17.3-inch<br>
-                            WQHD (2560 x 1440) 16:9<br>
-                            Anti-glare display<br>
-                            DCI-P3: 100%<br>
-                            Refresh Rate: 240Hz<br>
-                            Response Time: 3ms<br>
-                            IPS-level<br>
-                            Adaptive-Sync<br>
-                            MUX Switch + Optimus<br>
-                            Support Dolby Vision HDR: Yes
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Hard Drive</th>
+                            <td>2TB PCIe® 4.0 NVMe™ M.2 Performance SSD</td>
+                        </tr>
 
-                    <tr>
-                        <th>Ports</th>
-                        <td>
-                            1x 3.5mm Combo Audio Jack<br>
-                            1x HDMI 2.1<br>
-                            2x USB 3.2 Gen 1 Type-A<br>
-                            1x USB 3.2 Gen 2 Type-C support DisplayPort™ / power delivery / G-SYNC<br>
-                            1x Thunderbolt™ 4 support DisplayPort™<br>
-                            1x 2.5G LAN port
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Display</th>
+                            <td>
+                                17.3-inch<br>
+                                WQHD (2560 x 1440) 16:9<br>
+                                Anti-glare display<br>
+                                DCI-P3: 100%<br>
+                                Refresh Rate: 240Hz<br>
+                                Response Time: 3ms<br>
+                                IPS-level<br>
+                                Adaptive-Sync<br>
+                                MUX Switch + Optimus<br>
+                                Support Dolby Vision HDR: Yes
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Camera</th>
-                        <td>FHD 1080P@60FPS external camera</td>
-                    </tr>
+                        <tr>
+                            <th>Ports</th>
+                            <td>
+                                1x 3.5mm Combo Audio Jack<br>
+                                1x HDMI 2.1<br>
+                                2x USB 3.2 Gen 1 Type-A<br>
+                                1x USB 3.2 Gen 2 Type-C support DisplayPort™ / power delivery / G-SYNC<br>
+                                1x Thunderbolt™ 4 support DisplayPort™<br>
+                                1x 2.5G LAN port
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Dimensions & Weight</th>
-                        <td>
-                            Height: 2.90cm<br>
-                            Width: 35.0cm<br>
-                            Depth: 29.0cm<br>
-                            Weight: 2.80kg
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Camera</th>
+                            <td>FHD 1080P@60FPS external camera</td>
+                        </tr>
 
-                    <tr>
-                        <th>Audio and Speakers</th>
-                        <td>
-                            Smart Amp Technology<br>
-                            Dolby Atmos<br>
-                            AI noise-canceling technology<br>
-                            Hi-Res certification<br>
-                            Built-in array microphone<br>
-                            4-speaker system with Smart Amplifier Technology
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Dimensions & Weight</th>
+                            <td>
+                                Height: 2.90cm<br>
+                                Width: 35.0cm<br>
+                                Depth: 29.0cm<br>
+                                Weight: 2.80kg
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Power</th>
-                        <td>
-                            ø6.0, 280W AC Adapter, Output: 20V DC, 14A, 280W,
-                            Input: 100~240C AC 50/60Hz universal<br>
-                            TYPE-C, 100W AC Adapter, Output: 20V DC, 5A, 100W,
-                            Input: 100~240V AC 50/60Hz universal
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Audio and Speakers</th>
+                            <td>
+                                Smart Amp Technology<br>
+                                Dolby Atmos<br>
+                                AI noise-canceling technology<br>
+                                Hi-Res certification<br>
+                                Built-in array microphone<br>
+                                4-speaker system with Smart Amplifier Technology
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Battery</th>
-                        <td>90WHrs, 4S1P, 4-cell Li-ion</td>
-                    </tr>
+                        <tr>
+                            <th>Power</th>
+                            <td>
+                                ø6.0, 280W AC Adapter, Output: 20V DC, 14A, 280W,
+                                Input: 100~240C AC 50/60Hz universal<br>
+                                TYPE-C, 100W AC Adapter, Output: 20V DC, 5A, 100W,
+                                Input: 100~240V AC 50/60Hz universal
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Keyboard and Touchpad</th>
-                        <td>
-                            Backlit Chiclet Keyboard Per-Key RGB<br>
-                            Touchpad
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Battery</th>
+                            <td>90WHrs, 4S1P, 4-cell Li-ion</td>
+                        </tr>
 
-                    <tr>
-                        <th>Device Lighting</th>
-                        <td>
-                            Aura Sync Light Bar<br>
-                            Aura Sync logo<br>
-                            Aura Sync Bezel Glow
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Keyboard and Touchpad</th>
+                            <td>
+                                Backlit Chiclet Keyboard Per-Key RGB<br>
+                                Touchpad
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Network and Communication</th>
-                        <td>
-                            Wi-Fi 6E (802.11ax) (Triple band) 2*2 +
-                            Bluetooth 5.2 (*BT version may change with OS version different.) -RangeBoost
-                        </td>
-                    </tr>
+                        <tr>
+                            <th>Device Lighting</th>
+                            <td>
+                                Aura Sync Light Bar<br>
+                                Aura Sync logo<br>
+                                Aura Sync Bezel Glow
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Warranty</th>
-                        <td>3-year</td>
-                    </tr>
+                        <tr>
+                            <th>Network and Communication</th>
+                            <td>
+                                Wi-Fi 6E (802.11ax) (Triple band) 2*2 +
+                                Bluetooth 5.2 (*BT version may change with OS version different.) -RangeBoost
+                            </td>
+                        </tr>
 
-                    <tr>
-                        <th>Price</th>
-                        <td class="price">RM8000</td>
-                    </tr>
+                        <tr>
+                            <th>Warranty</th>
+                            <td>3-year</td>
+                        </tr>
 
+                        <tr>
+                            <th>Price</th>
+                            <td class="product-price">RM8000</td>
+                        </tr>
+
+                    </tbody>
                 </table>
             </div>
 
-            <a href="../html/branch.html" class="branch-link">
-                Find Our Branches
-            </a>
+            <div class="branch-information">
+                <p>
+                    Need more information? Visit our
+                    <a href="../html/branch.html">Branch</a>
+                    to choose your suitable computer!
+                </p>
+            </div>
+
         </section>
 
         <!-- PRODUCT VIDEO -->
         <section class="video-section">
-            <p class="section-subtitle">PRODUCT VIDEO</p>
-            <h2>Explore the ARSUS Max-666</h2>
-            <p>Watch the review and learn more about this laptop.</p>
 
-            <video controls>
-                <source src="../video/2021 ROG Zephyrus Duo 15 SE Review - Everything you need to know!.mp4"
-                        type="video/mp4">
-                Your browser does not support HTML video.
-            </video>
+            <div class="video-heading">
+                <p class="product-subtitle">WATCH & DISCOVER</p>
+                <h2>Product Review</h2>
+                <p>Watch the review and learn more about this laptop.</p>
+            </div>
+
+            <div class="video-container">
+                <video controls>
+                    <source src="../video/2021 ROG Zephyrus Duo 15 SE Review - Everything you need to know!.mp4"
+                            type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+
         </section>
 
-        <p class="bottom-message">
+        <p class="product-message">
             Thank you for exploring ARSUS COMPUTER SELL!
         </p>
 

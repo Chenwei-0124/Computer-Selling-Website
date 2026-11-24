@@ -1,4 +1,7 @@
+
 @charset "utf-8";
+
+/* GENERAL SETTINGS */
 
 * {
     padding: 0;
@@ -8,49 +11,88 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
     background: linear-gradient(
         135deg,
         rgba(102,126,234,0.65),
         rgba(118,75,162,0.65)
     );
+
     min-height: 100vh;
     overflow-x: hidden;
 }
 
-.product-page{
+/* MAIN PRODUCT PAGE */
+
+.product-page {
     width: 100%;
     padding: 150px 5% 60px;
 }
 
-.slideshow-section{
-    max-width: 800px;
+/* PRODUCT SLIDESHOW SECTION */
+
+.slideshow-section {
+    max-width: 1000px;
     margin: 0 auto 50px;
-    padding: 30px;
-    background: rgba(255, 255, 255, 0.15);
+    padding: 35px;
+
+    background: rgba(255,255,255,0.15);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
-    border: 2px solid rgba(255, 255, 255, 0.15);
+
+    border: 1px solid rgba(255,255,255,0.25);
     border-radius: 25px;
-    box-shadow: 0 8px 25px rgba(31, 38, 125, 0.15);
+
+    box-shadow: 0 8px 25px rgba(31,38,135,0.15);
 }
 
-.slideshow-container{
-    width: 100%;
+/* PRODUCT HEADING */
+
+.product-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.product-subtitle {
+    color: #ffe08a;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.product-heading h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 12px;
+}
+
+.product-heading p:last-child {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.9);
+}
+
+/* SLIDESHOW */
+
+.slideshow-container {
+    max-width: 800px;
     position: relative;
     margin: auto;
 }
 
-.mySlides{
+.product1-slide {
     display: none;
     text-align: center;
 }
 
-.mySlides img{
+.product1-slide img {
     width: 100%;
-    max-width: 500px;
-    height: 350px;
+    max-width: 600px;
+    height: 380px;
     object-fit: contain;
 }
+
+/* FADE EFFECT */
 
 .fade {
     animation: fade 1.5s ease;
@@ -66,13 +108,54 @@ body {
     }
 }
 
-.dots-container {
-    text-align: center;
-    margin-top: 20px;
+/* PREVIOUS AND NEXT BUTTONS */
+
+.prev,
+.next {
+    cursor: pointer;
+
+    position: absolute;
+    top: 50%;
+
+    width: auto;
+    padding: 14px;
+
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+
+    border-radius: 10px;
+    background: rgba(65,57,115,0.7);
+
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+    user-select: none;
 }
 
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover,
+.next:hover {
+    background: #ffd166;
+    color: #493d72;
+}
+
+/* SLIDESHOW DOTS */
+
+.dots-container {
+    text-align: center;
+    margin-top: 25px;
+}
 
 .dot {
+    cursor: pointer;
+
     height: 14px;
     width: 14px;
     margin: 0 5px;
@@ -84,58 +167,60 @@ body {
     transition: background-color 0.5s ease;
 }
 
-.dot.active {
+.dot.active,
+.dot:hover {
     background-color: #ffd166;
 }
 
-.product-information{
+/* PRODUCT INFORMATION */
+
+.product-information {
     max-width: 1100px;
     margin: auto;
     padding: 40px;
 
-    background: rgba(255, 255, 255, 0.15);
+    background: rgba(255,255,255,0.15);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
 
-    border: 2px solid rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255,255,255,0.25);
     border-radius: 25px;
-    box-shadow: 0 8px 25px rgba(31, 38, 125, 0.15);
+
+    box-shadow: 0 8px 25px rgba(31,38,135,0.15);
 }
 
-.product-heading{
+/* SPECIFICATION HEADING */
+
+.specification-heading {
     text-align: center;
     color: white;
     margin-bottom: 35px;
 }
 
-.product-subtitle{
-    color: #ffe08a;
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
+.specification-heading h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
 }
 
-.product-heading h1{
-    font-size: clamp(2rem,4vw,3rem);
-    margin-bottom: 15px;
-}
+/* SPECIFICATION TABLE */
 
-.product-heading h2{
-    font-size: clamp(1.2rem, 3vw, 1.8rem);
-    color: #ffe08a;
-}
-
-.table-container{
+.table-container {
     width: 100%;
     overflow-x: auto;
 }
 
-.information{
+.information {
     width: 100%;
     border-collapse: collapse;
     color: white;
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(255,255,255,0.08);
+}
+
+.information th,
+.information td {
+    padding: 18px;
+    border: 1px solid rgba(255,255,255,0.25);
+    text-align: left;
+    line-height: 1.8;
 }
 
 .information thead th {
@@ -144,31 +229,37 @@ body {
     font-size: 1.1rem;
 }
 
-.information th, .information td{
-    padding: 18px;
-    border: 1px solid rgba(255,255,255,0.25);
-    text-align: left;
-    line-height: 1.8;
-}
-
-.information tbody th{
+.information tbody th {
     width: 25%;
     color: #ffe08a;
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(255,255,255,0.08);
 }
 
-.information tbody tr{
+.information tbody tr {
     transition: background 0.3s ease;
 }
 
-.information tbody tr:hover{
-    background: rgba(255, 255, 255, 0.12);
+.information tbody tr:hover {
+    background: rgba(255,255,255,0.12);
 }
 
-.information .product-price {
+/* PRICE */
+
+.product-price {
     color: #ffd166;
     font-size: 1.4rem;
     font-weight: 800;
+}
+
+/* BRANCH INFORMATION */
+
+.branch-information {
+    text-align: center;
+    margin-top: 35px;
+
+    color: white;
+    font-size: 1rem;
+    line-height: 1.8;
 }
 
 .branch-information a {
@@ -183,7 +274,7 @@ body {
     text-decoration: underline;
 }
 
-/* bottom msg */
+/* BOTTOM MESSAGE */
 
 .product-message {
     text-align: center;
@@ -193,27 +284,26 @@ body {
     font-weight: 600;
 }
 
+/* TABLET */
+
 @media screen and (max-width: 800px) {
 
     .product-page {
         padding: 180px 4% 50px;
     }
 
+    .slideshow-section,
     .product-information {
         padding: 25px;
     }
 
-    .slideshow-section {
-        padding: 20px;
-    }
-
-    .mySlides img {
-        height: 280px;
+    .product1-slide img {
+        height: 300px;
     }
 
 }
 
-/* mobile */
+/* MOBILE */
 
 @media screen and (max-width: 550px) {
 
@@ -221,12 +311,19 @@ body {
         padding: 180px 15px 40px;
     }
 
+    .slideshow-section,
     .product-information {
         padding: 18px;
     }
 
-    .mySlides img {
+    .product1-slide img {
         height: 220px;
+    }
+
+    .prev,
+    .next {
+        padding: 9px;
+        font-size: 16px;
     }
 
     .information th,
@@ -239,16 +336,8 @@ body {
         width: 32%;
     }
 
-    .product-heading h1 {
-        font-size: 2rem;
-    }
-
     .product-subtitle {
         font-size: 0.75rem;
-    }
-
-    .branch-information {
-        font-size: 0.9rem;
     }
 
 }

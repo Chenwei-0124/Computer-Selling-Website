@@ -1,125 +1,378 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product 2</title>
-    <link rel="stylesheet" href="../css/product2.css">
-    <link rel="stylesheet" href="../header/header.css">
-    <link rel="stylesheet" href="../footer/footer.css">
+
+    <title>Product 2 - ARSUS GT727</title>
+
+    <link href="../css/product2.css" rel="stylesheet">
+    <link href="../header/header.css" rel="stylesheet">
+    <link href="../footer/footer.css" rel="stylesheet">
 </head>
 
 <body>
-    <!-- Hedaer and navigation -->
-  <header class="header">
-    <nav class="navbar">
-      <!-- logo and company name -->
-      <div class="brand">
-        <a href="../html/index.html">
-          <img src="../photo/logo.png" alt="ARSUS LOGO">
-        </a>
-        <h1>ARSUS COMPUTER SELL</h1>
-      </div>
-      <!-- navigation link -->
-      <div class="nav-menu">
-        <a href="index.html" class="navLinks">Home</a>
-        <!-- product dropdown -->
-        <div class="dropdown">
-          <a href="#" class="navLinks">Products ▾</a>
-          <div class="dropdown-content">
-            <a href="../html/product1.html">Product 1</a>
-            <a href="../html/product2.html">Product 2</a>
-            <a href="../html/product3.html">Product 3</a>
-            <a href="../html/product4.html">Product 4</a>
-          </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="brand">
+                <a href="../html/index.html">
+                    <img src="../photo/logo.png" alt="ARSUS LOGO">
+                </a>
+                <h1>ARSUS COMPUTER SELL</h1>
+            </div>
+
+            <div class="nav-menu">
+
+                <a href="index.html" class="navLinks">Home</a>
+
+                <div class="dropdown">
+                    <a href="#" class="navLinks">Products ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../html/product1.html">Product 1</a>
+                        <a href="../html/product2.html">Product 2</a>
+                        <a href="../html/product3.html">Product 3</a>
+                        <a href="../html/product4.html">Product 4</a>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <a href="../html/about_us.html" class="navLinks">About ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../html/about_us.html">About Us</a>
+                        <a href="../html/branch.html">Branch</a>
+                    </div>
+                </div>
+
+                <a href="../html/Live_chat.html" class="navLinks">Contact</a>
+
+                <div class="dropdown">
+                    <a href="#" class="navLinks">More ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../html/payment.html">Payment</a>
+                        <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
+                        <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
+                        <a href="../html/FAQ(General).html">FAQ (General)</a>
+                        <a href="../html/event.html">Event</a>
+                        <a href="../html/survey.html">Survey</a>
+                        <a href="../html/Membership.html">Membership</a>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="product-page">
+
+        <!-- PRODUCT SLIDESHOW -->
+        <section class="slideshow-section">
+
+            <div class="product-heading">
+                <p class="product-subtitle">ARSUS GAMING SERIES</p>
+                <h1>ARSUS GT727</h1>
+                <p>Powerful Gaming Performance</p>
+            </div>
+
+            <div class="slideshow-container">
+
+                <div class="gt-slide fade">
+                    <img src="../photo/allienware.png" alt="Alienware GT727 Front View">
+                </div>
+
+                <div class="gt-slide fade">
+                    <img src="../photo/allien_ware_original_part_2-removebg-preview.png" alt="Alienware GT727 View 2">
+                </div>
+
+                <div class="gt-slide fade">
+                    <img src="../photo/allien_ware_original_part_3-removebg-preview.png" alt="Alienware GT727 View 3">
+                </div>
+
+                <div class="gt-slide fade">
+                    <img src="../photo/allien_ware_original_part_4-removebg-preview.png" alt="Alienware GT727 View 4">
+                </div>
+
+                <div class="gt-slide fade">
+                    <img src="../photo/allien_ware_original_part_5-removebg-preview.png" alt="Alienware GT727 View 5">
+                </div>
+
+                <!-- PREVIOUS AND NEXT BUTTONS -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+            </div>
+
+            <!-- SLIDESHOW DOTS -->
+            <div class="dots-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+                <span class="dot" onclick="currentSlide(5)"></span>
+            </div>
+
+        </section>
+
+        <!-- PRODUCT SPECIFICATIONS -->
+        <section class="product-information">
+
+            <div class="specification-heading">
+                <p class="product-subtitle">TECHNICAL INFORMATION</p>
+                <h2>Product Specifications</h2>
+            </div>
+
+            <div class="table-container">
+
+                <table class="information">
+
+                    <thead>
+                        <tr>
+                            <th>Details</th>
+                            <th>Specification</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th>Processor</th>
+                            <td>12th Gen Intel® Core™ i9-12700H (24 MB cache, 14 cores, 20 threads, up to 4.70 GHz Turbo)</td>
+                        </tr>
+
+                        <tr>
+                            <th>Operating System</th>
+                            <td>Window 11 Home Single Language, English</td>
+                        </tr>
+
+                        <tr>
+                            <th>Video Card</th>
+                            <td>NVIDIA GeForce RTX™ 3080 Ti, 16GB GDDR6</td>
+                        </tr>
+
+                        <tr>
+                            <th>Memory</th>
+                            <td>64 GB, 2 x 32GB, DDR5, 4800 MHz, dual-channel</td>
+                        </tr>
+
+                        <tr>
+                            <th>Hard Drive</th>
+                            <td>2TB, M.2, PCle NVMe, SSD</td>
+                        </tr>
+
+                        <tr>
+                            <th>LCD</th>
+                            <td>19.3", FHD 1920x1080, 480Hz, Non-Touch, 3ms, ComfortView Plus, NVIDIA G-SYNC, Advanced Optimus</td>
+                        </tr>
+
+                        <tr>
+                            <th>Ports</th>
+                            <td>
+                                2 USB 3.2 Gen 1 ports with PowerShare
+                                <br>2 USB 3.2 Gen 2 Type-C® port with DisplayPort™ and Power Delivery
+                                <br>2 Thunderbolt™ 4 port with Power Delivery
+                                <br>2 Universal Audio Jack
+                                <br>2 HDMI 2.1 port
+                                <br>2 Mini DisplayPort™ 1.4
+                                <br>2 RJ45 Ethernet port
+                                <br>2 power-adapter port
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th>Slots</th>
+                            <td>1 microSD-card slot</td>
+                        </tr>
+
+                        <tr>
+                            <th>Dimensions & Weight</th>
+                            <td>
+                                Height: 2.30cm
+                                <br>Width: 35.0cm
+                                <br>Depth: 25.5cm
+                                <br>Weight: 2.50kg
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th>Audio and Speakers</th>
+                            <td>Stereo speakers, stereo tweeter 2 W x 2 and stereo woofer 2 W x 2 = 8 W total</td>
+                        </tr>
+
+                        <tr>
+                            <th>Power</th>
+                            <td>330W Small Form Factor adapter</td>
+                        </tr>
+
+                        <tr>
+                            <th>Primary Battery</th>
+                            <td>6 Cell, 87 Wh, Lithium Ion, Alienware Battery Defender</td>
+                        </tr>
+
+                        <tr>
+                            <th>Touchpad</th>
+                            <td>Multi-touch gesture Premium Precision glass touchpad with integrated scrolling</td>
+                        </tr>
+
+                        <tr>
+                            <th>Keyboard</th>
+                            <td>
+                                Alienware xSeries keyboard with per key RGB LED AlienFX lighting
+                                <br>Includes anti-ghosting technology
+                                <br>Alienware xSeries mechanical keyboard with per-key RGB LED
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th>Warranty</th>
+                            <td>3-year</td>
+                        </tr>
+
+                        <tr>
+                            <th>Price</th>
+                            <td class="product-price">RM9000</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="branch-information">
+                <p>
+                    Need more information?
+                    Visit our
+                    <a href="../html/branch.html">Branch</a>
+                    to choose your suitable computer!
+                </p>
+            </div>
+
+        </section>
+
+        <!-- PRODUCT VIDEO -->
+        <section class="video-section">
+
+            <div class="video-heading">
+                <p class="product-subtitle">WATCH & DISCOVER</p>
+                <h2>Product Review</h2>
+                <p>Learn more about the Alienware gaming laptop.</p>
+            </div>
+
+            <div class="video-container">
+                <video controls>
+                    <source src="../video/Alienware X17 Review - New EVERYTHING!.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+
+        </section>
+
+        <div class="product-message">
+            <cite>Welcome and Choose Your Suitable Computer</cite>
         </div>
-        <div class="dropdown">
-          <a href="../html/about_us.html" class="navLinks">About ▾</a>
-          <div class="dropdown-content">
-            <a href="../html/about_us.html">About Us</a>
-            <a href="../html/branch.html">Branch</a>
-          </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
+            </div>
+
+            <div class="footer-box">
+                <h2>OUR TEAM</h2>
+                <ul>
+                    <li>Lim Jin Soon</li>
+                    <li>Chong Jing Wei</li>
+                    <li>Chong Kar Hoe</li>
+                    <li>Beng Chen Wei</li>
+                    <li>Chan Chee Ming</li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h2>CONTACT US</h2>
+
+                <address>
+                    <p>
+                        &#128231;
+                        <a href="mailto:csarsus@gmail.com">csarsus@gmail.com</a>
+                    </p>
+
+                    <p>
+                        &#128241;
+                        <a href="tel:+60123456789">+60 123-456789</a>
+                    </p>
+                </address>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <img src="../photo/facebook.png" alt="Facebook">
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="../photo/IG.jpg" alt="Instagram">
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <img src="../photo/twitter.png" alt="Twitter">
+                    </a>
+                </div>
+            </div>
+
         </div>
-        <a href="../html/Live_chat.html" class="navLinks">Contact</a>
-        <!-- more dropdown -->
-        <div class="dropdown">
-          <a href="#" class="navLinks">More ▾</a>
 
-          <div class="dropdown-content">
-            <a href="../html/payment.html">Payment</a>
-            <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
-            <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
-            <a href="../html/FAQ(General).html">FAQ (General)</a>
-            <a href="../html/event.html">Event</a>
-            <a href="../html/survey.html">Survey</a>
-            <a href="../html/Membership.html">Membership</a>
-          </div>
+        <div class="footer-bottom">
+            <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
         </div>
-      </div>
-    </nav>
-  </header>
 
+    </footer>
 
+    <!-- SLIDESHOW JAVASCRIPT -->
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
 
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
 
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
 
-    <!-- footer -->
-  <footer>
-    <div class="footer-container">
-      <!-- COMPANY SLOGAN -->
-      <div class="footer-box">
-        <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
-      </div>
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("gt-slide");
+            let dots = document.getElementsByClassName("dot");
 
-      <!-- our team -->
-      <div class="footer-box">
-        <h2>OUR TEAM</h2>
-        <ul>
-          <li>Lim Jin Soon</li>
-          <li>Chong Jing Wei</li>
-          <li>Chong Kar Hoe</li>
-          <li>Beng Chen Wei</li>
-          <li>Chan Chee Ming</li>
-        </ul>
-      </div>
+            if (n > slides.length) {
+                slideIndex = 1;
+            }
 
-      <!-- contact us -->
-      <div class="footer-box">
-        <h2>CONTACT US</h2>
-        <address>
-          <p>
-            &#128231;
-            <a href="mailto:csarsus@gmail.com">
-              csarsus@gmail.com
-            </a>
-          </p>
-          <p>
-            &#128241;
-            <a href="tel:+60123456789">
-              +60 123-456789
-            </a>
-          </p>
-        </address>
+            if (n < 1) {
+                slideIndex = slides.length;
+            }
 
-        <!-- social -->
-        <div class="social-icons">
-          <a href="#" aria-label="Facebook">
-            <img src="../photo/facebook.png" alt="Facebook">
-          </a>
-          <a href="#" aria-label="Instagram">
-            <img src="../photo/IG.jpg" alt="Instagram">
-          </a>
-          <a href="#" aria-label="Twitter">
-            <img src="../photo/twitter.png" alt="Twitter">
-          </a>
-        </div>
-      </div>
-    </div>
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
 
-    <div class="footer-bottom">
-      <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
-    </div>
+            for (i = 0; i < dots.length; i++) {
+                dots[i].classList.remove("active");
+            }
 
-  </footer>
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].classList.add("active");
+        }
+    </script>
+
 </body>
 </html>
