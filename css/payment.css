@@ -102,7 +102,7 @@ input[type="email"],
 input[type="tel"],
 textarea,
 select {
-    width: 100%;
+    width: 85%;
     padding: 11px 13px;
 
     font-family: inherit;
