@@ -1,0 +1,307 @@
+
+/* ==============================
+   GENERAL PAGE
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        rgba(102, 126, 234, 0.65),
+        rgba(118, 75, 162, 0.65)
+    );
+
+    color: white;
+}
+
+
+/* ==============================
+   MEMBERSHIP PAGE
+============================== */
+
+.membership-page {
+    min-height: 100vh;
+    padding: 150px 5% 60px;
+}
+
+
+/* ==============================
+   PAGE HEADING
+============================== */
+
+.membership-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.membership-heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: white;
+
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.membership-heading p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 5px 0;
+
+    color: rgba(255, 255, 255, 0.9);
+}
+
+
+/* ==============================
+   MEMBERSHIP CONTAINER
+============================== */
+
+.membership-container {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    align-items: stretch;
+}
+
+
+/* ==============================
+   MEMBERSHIP CARD
+============================== */
+
+.membership-card {
+    display: flex;
+    flex-direction: column;
+
+    padding: 28px 25px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(31, 38, 135, 0.15);
+
+    transition: 0.3s ease;
+}
+
+.membership-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(31, 38, 135, 0.25);
+}
+
+
+/* ==============================
+   MEMBERSHIP TITLE
+============================== */
+
+.membership-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.membership-title h2 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: #ffe08a;
+}
+
+.membership-title p {
+    font-size: 14px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+
+/* ==============================
+   MEMBERSHIP IMAGE
+============================== */
+
+.membership-image {
+    width: 100%;
+    height: 210px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+}
+
+.membership-image img {
+    max-width: 90%;
+    max-height: 190px;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+/* ==============================
+   MEMBERSHIP BENEFITS
+============================== */
+
+.membership-benefits {
+    flex-grow: 1;
+}
+
+.membership-benefits h3 {
+    font-size: 18px;
+    color: #ffe08a;
+    margin-bottom: 15px;
+}
+
+.membership-benefits ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.membership-benefits li {
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 12px;
+
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.membership-benefits li::marker {
+    color: #ffe08a;
+}
+
+
+/* ==============================
+   MEMBERSHIP PRICE
+============================== */
+
+.membership-price {
+    text-align: center;
+
+    margin-top: 25px;
+    padding: 18px 10px;
+
+    background: rgba(73, 61, 114, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 15px;
+}
+
+.membership-price p {
+    margin: 0 0 8px;
+    font-size: 14px;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.membership-price h3 {
+    margin: 0;
+
+    font-size: 32px;
+    color: #ffe08a;
+}
+
+.membership-price span {
+    font-size: 15px;
+    font-weight: normal;
+    color: white;
+}
+
+
+/* ==============================
+   DIFFERENT MEMBERSHIP ACCENTS
+============================== */
+
+.normal-card {
+    border-top: 5px solid #d9d9e5;
+}
+
+.prime-card {
+    border-top: 5px solid #ffd700;
+}
+
+.ultra-card {
+    border-top: 5px solid #d8c5ff;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 1000px) {
+
+    .membership-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ultra-card {
+        grid-column: 1 / -1;
+    }
+
+    .membership-page {
+        padding: 180px 4% 50px;
+    }
+}
+
+
+@media screen and (max-width: 650px) {
+
+    .membership-page {
+        padding: 180px 15px 40px;
+    }
+
+    .membership-heading h1 {
+        font-size: 29px;
+    }
+
+    .membership-heading p {
+        font-size: 14px;
+    }
+
+    .membership-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .ultra-card {
+        grid-column: auto;
+    }
+
+    .membership-card {
+        padding: 23px 20px;
+    }
+
+    .membership-title h2 {
+        font-size: 25px;
+    }
+
+    .membership-image {
+        height: 190px;
+    }
+
+    .membership-image img {
+        max-height: 170px;
+    }
+
+    .membership-price h3 {
+        font-size: 28px;
+    }
+}

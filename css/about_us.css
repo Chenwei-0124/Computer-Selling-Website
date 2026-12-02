@@ -1,0 +1,175 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgba(102, 126, 234, 0.65),
+        rgba(118, 75, 162, 0.65)
+    );
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* MAIN ABOUT PAGE */
+.about-page {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 150px 5% 60px;
+    isolation: isolate;
+}
+
+/* BACKGROUND VIDEO */
+.video-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.video-background video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* DARK VIDEO OVERLAY */
+.video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 25, 65, 0.65);
+}
+
+/* ABOUT CONTENT */
+.about-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* PAGE HEADING */
+.about-heading {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.about-subtitle {
+    color: #ffe08a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.about-heading h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 12px;
+}
+
+.about-heading > p:last-child {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+}
+
+/* ABOUT INFORMATION */
+.about-information {
+    max-width: 1000px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ABOUT CARDS */
+.about-card {
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(31, 38, 135, 0.15);
+
+    color: white;
+}
+
+.about-card h2 {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+.about-card p:last-child {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+/* BOTTOM MESSAGE */
+.about-message {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* TABLET */
+@media screen and (max-width: 800px) {
+
+    .about-page {
+        padding: 180px 4% 50px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 550px) {
+
+    .about-page {
+        padding: 180px 15px 40px;
+    }
+
+    .about-heading {
+        margin-bottom: 30px;
+    }
+
+    .about-card {
+        padding: 22px 18px;
+        border-radius: 18px;
+    }
+
+    .about-card h2 {
+        font-size: 1.4rem;
+    }
+
+    .about-card p:last-child {
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    .about-subtitle {
+        font-size: 0.75rem;
+    }
+
+    .about-message {
+        font-size: 0.9rem;
+    }
+}

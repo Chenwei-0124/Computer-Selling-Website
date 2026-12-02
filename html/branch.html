@@ -1,258 +1,437 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <!--
-     Assignment
-    Branch and comment of buyer
+        Assignment:
+        Branch and comments of buyers
 
-    Filename: cs_branch.html
-   -->
+        Filename: cs_branch.html
+    -->
 
-    <meta charset="utf-8" />
-    <link href="../css/index.css" rel="stylesheet" />
-    <link href="../css/branch.css" rel="stylesheet" />
-    <link href="../header/header.css" rel="stylesheet" />
-    <link href="../footer/footer.css" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ARSUS - Our Branches</title>
+
+    <link href="../header/header.css" rel="stylesheet">
+    <link href="../footer/footer.css" rel="stylesheet">
+    <link href="../css/branch.css" rel="stylesheet">
 </head>
 
-
 <body>
-    <header class="header">
-    <nav class="navbar">
-      <!-- logo and company name -->
-      <div class="brand">
-        <a href="../html/index.html">
-          <img src="../photo/logo.png" alt="ARSUS LOGO">
-        </a>
-        <h1>ARSUS COMPUTER SELL</h1>
-      </div>
-      <!-- navigation link -->
-      <div class="nav-menu">
-        <a href="index.html" class="navLinks">Home</a>
-        <!-- product dropdown -->
-        <div class="dropdown">
-          <a href="#" class="navLinks">Products ▾</a>
-          <div class="dropdown-content">
-            <a href="../html/product1.html">Product 1</a>
-            <a href="../html/product2.html">Product 2</a>
-            <a href="../html/product3.html">Product 3</a>
-            <a href="../html/product4.html">Product 4</a>
-          </div>
-        </div>
-        <div class="dropdown">
-          <a href="../html/about_us.html" class="navLinks">About ▾</a>
-          <div class="dropdown-content">
-            <a href="../html/about_us.html">About Us</a>
-            <a href="../html/branch.html">Branch</a>
-          </div>
-        </div>
-        <a href="../html/Live_chat.html" class="navLinks">Contact</a>
-        <!-- more dropdown -->
-        <div class="dropdown">
-          <a href="#" class="navLinks">More ▾</a>
 
-          <div class="dropdown-content">
-            <a href="../html/payment.html">Payment</a>
-            <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
-            <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
-            <a href="../html/FAQ(General).html">FAQ (General)</a>
-            <a href="../html/event.html">Event</a>
-            <a href="../html/survey.html">Survey</a>
-            <a href="../html/Membership.html">Membership</a>
-          </div>
-        </div>
-      </div>
-    </nav>
-  </header>
-        <nav class="horizontal" style="margin-left: 100px;">
-            <ul>
-                <li><a href="../html/about_us.html">About Us</a></li>
-                <li><a href="../html/payment.html">Payment</a></li>
-                <li><a href="">FAQ</a>
-                    <div class="list">
-                        <ul>
-                            <li><a href="../html/FAQ(delivery).html">FAQ(Delivery)</a></li>
-                            <li><a href="../html/FAQ(payment).html">FAQ(Payment)</a></li>
-                            <li><a href="../html/FAQ(General).html">FAQ(General)</a></li>
-                        </ul>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="brand">
+                <a href="../html/index.html">
+                    <img src="../photo/logo.png" alt="ARSUS LOGO">
+                </a>
+                <h1>ARSUS COMPUTER SELL</h1>
+            </div>
+
+            <div class="nav-menu">
+
+                <a href="index.html" class="navLinks">Home</a>
+
+                <div class="dropdown">
+                    <a href="#" class="navLinks">Products ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../html/product1.html">Product 1</a>
+                        <a href="../html/product2.html">Product 2</a>
+                        <a href="../html/product3.html">Product 3</a>
+                        <a href="../html/product4.html">Product 4</a>
                     </div>
-                </li>
-                <li><a href="../html/event.html">Event</a></li>
-                <li><a href="../html/survey.html">Survey</a></li>
-                <li><a href="../html/Live_chat.html">Live Chat</a></li>
-                <li><a href="../html/Membership.html">MemberShip</a></li>
-            </ul>
+                </div>
+
+                <div class="dropdown">
+                    <a href="../html/about_us.html" class="navLinks">About ▾</a>
+                    <div class="dropdown-content">
+                        <a href="../html/about_us.html">About Us</a>
+                        <a href="../html/branch.html">Branch</a>
+                    </div>
+                </div>
+
+                <a href="../html/Live_chat.html" class="navLinks">Contact</a>
+
+                <div class="dropdown">
+                    <a href="#" class="navLinks">More ▾</a>
+
+                    <div class="dropdown-content">
+                        <a href="../html/payment.html">Payment</a>
+                        <a href="../html/FAQ(delivery).html">FAQ (Delivery)</a>
+                        <a href="../html/FAQ(payment).html">FAQ (Payment)</a>
+                        <a href="../html/FAQ(General).html">FAQ (General)</a>
+                        <a href="../html/event.html">Event</a>
+                        <a href="../html/survey.html">Survey</a>
+                        <a href="../html/Membership.html">Membership</a>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- BRANCH PAGE -->
+    <main class="branch-page">
+
+        <!-- PAGE HEADING -->
+        <section class="branch-heading">
+            <p class="branch-subtitle">DISCOVER OUR LOCATIONS</p>
+            <h1>Our Branches</h1>
+            <p>
+                Explore our ARSUS branches and discover what our customers
+                think about our computers.
+            </p>
+        </section>
+
+
+        <!-- BRANCH NAVIGATION -->
+        <nav class="branch-subnav">
+            <a href="#headquarters">Headquarters</a>
+            <a href="#antler">Antler</a>
+            <a href="#eternity">Eternity</a>
+            <a href="#acher">Acher & Allure</a>
+            <a href="#immortal">Immortal</a>
         </nav>
 
-    <table class="branches" width="100%">
-        <thead>
-            <div class="hquarter">
-                <tr>
-                    <th><img src="../photo/arsushq.png" alt="headquarter" width="250" style="border-radius: 50%;" />
 
-            </div>
-            <div class="hquarter">
-                <p>Great Great Great!!<br />
-                    The Greatest Computer Ever!!!<br />
-                    I believed that if you all use this computer,<br />
-                    will got addicted with this computer!!!
-                    <br />
-                    <mdash>---</mdash><cite>Axelender</cite>
-                    <strong>IMMORTAL</strong>
-                    <br />
-                    <br />email:<a href="immortalbranch@gmail.com">immortalbranch@gmail.com</a>
-                    <br />Contact Us:<a href="+60 18-331278">+60 18-331278</a>
-                    </th>
-                    </tr>
-            </div>
-        </thead>
+        <!-- HEADQUARTERS -->
+        <section class="headquarters-section" id="headquarters">
 
+            <div class="branch-card headquarters-card">
 
-        <tbody>
-            <tr>
-                <td>
-                    <div class="branch">
-                        <img src="../photo/antlerbranch_logo.png" alt="branch" width="250"
-                            style="border-radius: 50%;" />
-                    </div>
-                    <div class="branch">
-                        <p>Here are the branch of <strong>ARSUS COMPUTER</strong> at Penang.<br />
-                            Best and first choice for every workers or students.<br />
-                            Great and highly recommended for all !!!.
-                            <br />
-                            <mdash>---</mdash><cite>Jackson Lim</cite> (Dewite)
-                        </p>
-                        <strong>ANTLER</strong>
-                        <br />email:<a href="antlerbranch@gmail.com">antlerbranch@gmail.com</a>
-                        <br />Contact Us:<a href="+60 11-185397">+60 11-185397</a>
-                        <br />More Information:<a href="../html/product1.html">Product 1</a>
-                    </div>
-
-                    <br />
-
-                    <div class="branch">
-                        <img src="../photo/eternitybranch_logo.png" alt="branch" width="250"
-                            style="border-radius: 50%;" />
-                    </div>
-                    <div class="branch">
-                        <p>Perfect Gorgeous SuperPower computer!!! <br />
-                            Can use last longer !!!<br />
-                            I have been use for 5 years, it still <br />
-                            working like a new one !!!
-                            <br />
-                            <mdash>---</mdash><cite>Alim Jack</cite>
-                        </p>
-                        <strong>ETERNITY</strong>
-                        <br />email:<a href="eternitybranch@gmail.com">eternitybranch@gmail.com</a>
-                        <br />Contact Us:<a href="+60 13-889634">+60 11-889634</a>
-                        <br />More Information:<a href="../html/product2.html">Product 2</a>
-                </td>
+                <div class="branch-image">
+                    <img src="../photo/arsushq.png" alt="ARSUS Headquarters">
                 </div>
-            </tr>
 
-            <br />
+                <div class="branch-details">
 
-            <tr>
-                <td>
-                    <div class="branch">
-                        <img src="../photo/johorbranch_logo.png" alt="branch" width="250" style="border-radius: 50%;" />
+                    <p class="branch-label">MAIN HEADQUARTERS</p>
+
+                    <h2>IMMORTAL</h2>
+
+                    <p class="branch-review">
+                        Great Great Great!!<br>
+                        The Greatest Computer Ever!!!<br>
+                        I believed that if you all use this computer,
+                        will got addicted with this computer!!!
+                    </p>
+
+                    <p class="review-author">
+                        — <cite>Axelender</cite>
+                    </p>
+
+                    <div class="branch-contact">
+                        <p>
+                            <strong>Email:</strong>
+                            <a href="mailto:immortalbranch@gmail.com">
+                                immortalbranch@gmail.com
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Contact Us:</strong>
+                            <a href="tel:+6018331278">
+                                +60 18-331278
+                            </a>
+                        </p>
                     </div>
-                    <div class="branch">
-                        <p>What a <cite>Immaculate Computer</cite> !!!<br />
-                            I can use this computer to play games, <br />
-                            listen to music, study and so on!<br />
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- OTHER BRANCHES -->
+        <section class="branch-section">
+
+            <div class="section-heading">
+                <h2>Explore Our Branches</h2>
+                <p>Find out more about our branches and customer experiences.</p>
+            </div>
+
+            <div class="branch-grid">
+
+
+                <!-- ANTLER -->
+                <article class="branch-card" id="antler">
+
+                    <div class="branch-image">
+                        <img src="../photo/antlerbranch_logo.png" alt="Antler Branch">
+                    </div>
+
+                    <div class="branch-details">
+
+                        <p class="branch-label">PENANG BRANCH</p>
+
+                        <h2>ANTLER</h2>
+
+                        <p class="branch-review">
+                            Here are the branch of <strong>ARSUS COMPUTER</strong>
+                            at Penang.<br>
+                            Best and first choice for every workers or students.<br>
+                            Great and highly recommended for all!!!
+                        </p>
+
+                        <p class="review-author">
+                            — <cite>Jackson Lim</cite> (Dewite)
+                        </p>
+
+                        <div class="branch-contact">
+
+                            <p>
+                                <strong>Email:</strong>
+                                <a href="mailto:antlerbranch@gmail.com">
+                                    antlerbranch@gmail.com
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>Contact Us:</strong>
+                                <a href="tel:+6011185397">
+                                    +60 11-185397
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>More Information:</strong>
+                                <a href="../html/product1.html">Product 1</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- ETERNITY -->
+                <article class="branch-card" id="eternity">
+
+                    <div class="branch-image">
+                        <img src="../photo/eternitybranch_logo.png" alt="Eternity Branch">
+                    </div>
+
+                    <div class="branch-details">
+
+                        <p class="branch-label">BRANCH</p>
+
+                        <h2>ETERNITY</h2>
+
+                        <p class="branch-review">
+                            Perfect Gorgeous SuperPower computer!!!<br>
+                            Can use last longer!!!<br>
+                            I have been use for 5 years, it still
+                            working like a new one!!!
+                        </p>
+
+                        <p class="review-author">
+                            — <cite>Alim Jack</cite>
+                        </p>
+
+                        <div class="branch-contact">
+
+                            <p>
+                                <strong>Email:</strong>
+                                <a href="mailto:eternitybranch@gmail.com">
+                                    eternitybranch@gmail.com
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>Contact Us:</strong>
+                                <a href="tel:+6011889634">
+                                    +60 11-889634
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>More Information:</strong>
+                                <a href="../html/product2.html">Product 2</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- ACHER & ALLURE -->
+                <article class="branch-card" id="acher">
+
+                    <div class="branch-image">
+                        <img src="../photo/johorbranch_logo.png" alt="Acher and Allure Branch">
+                    </div>
+
+                    <div class="branch-details">
+
+                        <p class="branch-label">JOHOR BRANCH</p>
+
+                        <h2>Acher &amp; Allure</h2>
+
+                        <p class="branch-review">
+                            What a <cite>Immaculate Computer</cite>!!!<br>
+                            I can use this computer to play games,
+                            listen to music, study and so on!<br>
                             I really recommend for you all!!!
-                            <br />
-                            <mdash>---</mdash><cite>Lucas</cite>
                         </p>
-                        <strong>Acher & Allure'</strong>
-                        <br />email:<a href="acher&allurebranch@gmail.com">acher&allurebranch@gmail.com</a>
-                        <br />Contact Us:<a href="+60 13-456834">+60 11-456834</a>
-                        <br />More Information:<a href="../html/product3.html">Product 3</a>
+
+                        <p class="review-author">
+                            — <cite>Lucas</cite>
+                        </p>
+
+                        <div class="branch-contact">
+
+                            <p>
+                                <strong>Email:</strong>
+                                <a href="mailto:acher&allurebranch@gmail.com">
+                                    acher&amp;allurebranch@gmail.com
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>Contact Us:</strong>
+                                <a href="tel:+6011456834">
+                                    +60 11-456834
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>More Information:</strong>
+                                <a href="../html/product3.html">Product 3</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- IMMORTAL -->
+                <article class="branch-card" id="immortal">
+
+                    <div class="branch-image">
+                        <img src="../photo/KL branch.png" alt="Immortal Branch">
                     </div>
 
-                    <br />
+                    <div class="branch-details">
 
-                    <div class="branch">
-                        <img src="../photo/KL branch.png" alt="branch" width="250" style="border-radius: 50%;" />
-                    </div>
-                    <div class="branch">
-                        <p>Great Great Great!!<br />
-                            The Greatest Computer Ever!!!<br />
-                            I believed that if you all use this computer,<br />
+                        <p class="branch-label">KUALA LUMPUR BRANCH</p>
+
+                        <h2>IMMORTAL</h2>
+
+                        <p class="branch-review">
+                            Great Great Great!!<br>
+                            The Greatest Computer Ever!!!<br>
+                            I believed that if you all use this computer,
                             will got addicted with this computer!!!
-                            <br />
-                            <mdash>---</mdash><cite>Axelender</cite>
                         </p>
-                        <strong>IMMORTAL</strong>
-                        <br />email:<a href="immortalbranch@gmail.com">immortalbranch@gmail.com</a>
-                        <br />Contact Us:<a href="+60 18-331278">+60 18-331278</a>
-                        <br />More Information:<a href="../html/product4.html">Product 4</a>
-                </td>
+
+                        <p class="review-author">
+                            — <cite>Axelender</cite>
+                        </p>
+
+                        <div class="branch-contact">
+
+                            <p>
+                                <strong>Email:</strong>
+                                <a href="mailto:immortalbranch@gmail.com">
+                                    immortalbranch@gmail.com
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>Contact Us:</strong>
+                                <a href="tel:+6018331278">
+                                    +60 18-331278
+                                </a>
+                            </p>
+
+                            <p>
+                                <strong>More Information:</strong>
+                                <a href="../html/product4.html">Product 4</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <p class="branch-message">
+            Thank you for supporting ARSUS COMPUTER SELL!
+        </p>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
+            </div>
+
+            <div class="footer-box">
+                <h2>OUR TEAM</h2>
+                <ul>
+                    <li>Lim Jin Soon</li>
+                    <li>Chong Jing Wei</li>
+                    <li>Chong Kar Hoe</li>
+                    <li>Beng Chen Wei</li>
+                    <li>Chan Chee Ming</li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h2>CONTACT US</h2>
+
+                <address>
+                    <p>
+                        &#128231;
+                        <a href="mailto:csarsus@gmail.com">
+                            csarsus@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        &#128241;
+                        <a href="tel:+60123456789">
+                            +60 123-456789
+                        </a>
+                    </p>
+                </address>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <img src="../photo/facebook.png" alt="Facebook">
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="../photo/IG.jpg" alt="Instagram">
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <img src="../photo/twitter.png" alt="Twitter">
+                    </a>
                 </div>
-            </tr>
-        </tbody>
-    </table>
+            </div>
 
-   <footer>
-    <div class="footer-container">
-      <!-- COMPANY SLOGAN -->
-      <div class="footer-box">
-        <img src="../photo/slogan.png" alt="ARSUS Company Slogan">
-      </div>
-
-      <!-- our team -->
-      <div class="footer-box">
-        <h2>OUR TEAM</h2>
-        <ul>
-          <li>Lim Jin Soon</li>
-          <li>Chong Jing Wei</li>
-          <li>Chong Kar Hoe</li>
-          <li>Beng Chen Wei</li>
-          <li>Chan Chee Ming</li>
-        </ul>
-      </div>
-
-      <!-- contact us -->
-      <div class="footer-box">
-        <h2>CONTACT US</h2>
-        <address>
-          <p>
-            &#128231;
-            <a href="mailto:csarsus@gmail.com">
-              csarsus@gmail.com
-            </a>
-          </p>
-          <p>
-            &#128241;
-            <a href="tel:+60123456789">
-              +60 123-456789
-            </a>
-          </p>
-        </address>
-
-        <!-- social -->
-        <div class="social-icons">
-          <a href="#" aria-label="Facebook">
-            <img src="../photo/facebook.png" alt="Facebook">
-          </a>
-          <a href="#" aria-label="Instagram">
-            <img src="../photo/IG.jpg" alt="Instagram">
-          </a>
-          <a href="#" aria-label="Twitter">
-            <img src="../photo/twitter.png" alt="Twitter">
-          </a>
         </div>
-      </div>
-    </div>
 
-    <div class="footer-bottom">
-      <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
-    </div>
-
-  </footer>
+        <div class="footer-bottom">
+            <p>© 2026 ARSUS COMPUTER SELL. All Rights Reserved.</p>
+        </div>
+    </footer>
 
 </body>
-
 </html>

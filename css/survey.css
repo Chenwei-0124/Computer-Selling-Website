@@ -1,0 +1,386 @@
+
+/* ==============================
+   GENERAL PAGE
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgba(102, 126, 234, 0.65),
+        rgba(118, 75, 162, 0.65)
+    );
+    color: white;
+}
+
+.survey-page {
+    min-height: 100vh;
+    padding: 120px 5% 60px;
+}
+
+/* ==============================
+   PAGE HEADING
+============================== */
+
+.survey-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.survey-heading h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.survey-heading p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 5px 0;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==============================
+   SURVEY CONTAINER
+============================== */
+
+.survey-container {
+    max-width: 950px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(31, 38, 135, 0.15);
+}
+
+/* ==============================
+   FIELDSETS
+============================== */
+
+.survey-section {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
+    padding: 25px;
+    margin: 0 0 25px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.survey-section legend {
+    padding: 8px 18px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #ffe08a;
+    background: rgba(73, 61, 114, 0.8);
+    border-radius: 20px;
+}
+
+.section-description,
+.rating-description {
+    margin: 5px 0 20px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.small-description {
+    font-size: 13px;
+    margin: 5px 0 12px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ==============================
+   FORM GROUPS
+============================== */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group:last-child {
+    margin-bottom: 5px;
+}
+
+.form-group > label,
+.rating-group > p {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.form-group label span,
+.rating-group span {
+    color: #ffe08a;
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: #493d72;
+    font-family: inherit;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ffe08a;
+    box-shadow: 0 0 0 3px rgba(255, 224, 138, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+/* ==============================
+   RADIO BUTTONS
+============================== */
+
+.radio-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    align-items: center;
+}
+
+.radio-options label,
+.checkbox-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #ffe08a;
+    cursor: pointer;
+}
+
+/* ==============================
+   RATING SCALE
+============================== */
+
+.rating-scale {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.rating-scale span {
+    background: rgba(73, 61, 114, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #ffe08a;
+}
+
+.rating-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 15px;
+    margin-bottom: 12px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+
+.rating-group > p {
+    margin: 0;
+    min-width: 180px;
+}
+
+.rating-options {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.rating-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+}
+
+/* ==============================
+   CHECKBOXES
+============================== */
+
+.checkbox-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    margin-top: 12px;
+}
+
+/* ==============================
+   SUBMIT AND CLEAR BUTTONS
+============================== */
+
+.survey-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.survey-buttons input {
+    min-width: 160px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.survey-buttons input[type="submit"] {
+    background: #ffe08a;
+    color: #493d72;
+}
+
+.survey-buttons input[type="reset"] {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.survey-buttons input:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.survey-buttons input[type="submit"]:hover {
+    background: #ffd45c;
+}
+
+.survey-buttons input[type="reset"]:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.required-note {
+    text-align: center;
+    font-size: 13px;
+    color: #ffe08a;
+    margin-top: 20px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 800px) {
+
+    .survey-page {
+        padding: 180px 4% 50px;
+    }
+
+    .survey-container {
+        padding: 25px;
+    }
+
+    .survey-heading h1 {
+        font-size: 32px;
+    }
+
+    .rating-group {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .rating-group > p {
+        min-width: auto;
+    }
+}
+
+@media screen and (max-width: 550px) {
+
+    .survey-page {
+        padding: 180px 15px 40px;
+    }
+
+    .survey-container {
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .survey-heading h1 {
+        font-size: 27px;
+    }
+
+    .survey-heading p {
+        font-size: 14px;
+    }
+
+    .survey-section {
+        padding: 18px 14px;
+    }
+
+    .survey-section legend {
+        font-size: 16px;
+    }
+
+    .rating-options {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .rating-scale {
+        gap: 7px;
+    }
+
+    .rating-scale span {
+        font-size: 11px;
+        padding: 7px 9px;
+    }
+
+    .radio-options,
+    .checkbox-options {
+        gap: 12px 18px;
+    }
+
+    .survey-buttons {
+        flex-direction: column;
+    }
+
+    .survey-buttons input {
+        width: 100%;
+    }
+}
